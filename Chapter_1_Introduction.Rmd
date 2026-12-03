@@ -18,6 +18,25 @@ R can act as a calculator.
 2+2
 ```
 
+```{r}
+twos <- rep(c(2),5)
+twos
+```
+
+
+```{r}
+count <- 0:4
+count
+
+
+```
+
+```{r}
+powers_of_two <- twos^count
+powers_of_two
+
+```
+
 ## R Markdown
 
 This is an R Markdown document. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see <http://rmarkdown.rstudio.com>.
