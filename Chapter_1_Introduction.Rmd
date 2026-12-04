@@ -23,6 +23,7 @@ twos <- rep(c(2),5)
 twos
 ```
 
+A vector with the integers $0$ through $4$.
 
 ```{r}
 count <- 0:4
