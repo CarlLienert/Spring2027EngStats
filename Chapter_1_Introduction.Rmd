@@ -32,6 +32,8 @@ count
 
 ```
 
+A vector with the powers of $2$: $2^k$
+
 ```{r}
 powers_of_two <- twos^count
 powers_of_two
