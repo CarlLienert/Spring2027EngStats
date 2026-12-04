@@ -79,6 +79,8 @@ my_number <- 60
 ```
 
 Using `<-` instead of `=` is good R form.  Sometimes `=` might work, but it might also cause problems. 
+
+
 ## Vectors and Data
 
 

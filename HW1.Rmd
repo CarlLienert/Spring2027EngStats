@@ -9,6 +9,42 @@ output: html_document
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
+## Question 1.
+
+```{r}
+x <- c(1,2,3)
+y <- c(6,5,4)
+x*2
+```
+
+```{r}
+x[1]
+
+```
+
+
+## Question 4
+
+```{r}
+p <- seq(from=0, to=1, by=0.2)
+p
+```
+
+```{r}
+plot(p, p*(1-p), type="l")
+```
+```{r}
+?plot
+```
+
+
+## Question 5
+
+```{r}
+sum((1:110)^2)
+```
+
+
 ```{r}
 ints <- 1:100
 sum(ints^2)
