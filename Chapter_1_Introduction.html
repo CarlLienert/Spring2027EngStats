@@ -358,11 +358,57 @@ display: none;
 
 
 <p>Leave the “chunk” above alone.</p>
-<div id="calculator" class="section level2">
-<h2>Calculator</h2>
+<div id="as-calculator" class="section level2">
+<h2>As Calculator</h2>
 <p>R can act as a calculator.</p>
 <pre class="r"><code>2+2</code></pre>
 <pre><code>## [1] 4</code></pre>
+</div>
+<div id="functions" class="section level2">
+<h2>Functions</h2>
+<p>R has many built in functions. For example <span class="math inline">\(e^x\)</span>:</p>
+<pre class="r"><code>exp(4)</code></pre>
+<pre><code>## [1] 54.59815</code></pre>
+<p>which you can use to obtain the constant <span class="math inline">\(e\)</span>:</p>
+<pre class="r"><code>exp(1)</code></pre>
+<pre><code>## [1] 2.718282</code></pre>
+<p>Be careful that you know what the function is, in fact, doing!
+Compute <span class="math inline">\(log(10)\)</span>:</p>
+<pre class="r"><code>log(10)</code></pre>
+<pre><code>## [1] 2.302585</code></pre>
+<p>So, for R, or <code>log</code> is the natural logarithm <span class="math inline">\(ln(x)\)</span>.</p>
+<p>How do you get <span class="math inline">\(log_{10}(x)\)</span>?</p>
+<p>Try:</p>
+<pre class="r"><code>?log</code></pre>
+<pre><code>## Help on topic &#39;log&#39; was found in the following packages:
+## 
+##   Package               Library
+##   base                  /Library/Frameworks/R.framework/Resources/library
+##   otel                  /Library/Frameworks/R.framework/Versions/4.6/Resources/library
+## 
+## 
+## Using the first match ...</code></pre>
+<p>There are a couple solutions.</p>
+<pre class="r"><code>log10(10)</code></pre>
+<pre><code>## [1] 1</code></pre>
+<p>or</p>
+<pre class="r"><code>log(10, base=10)</code></pre>
+<pre><code>## [1] 1</code></pre>
+<p>Compare the following two commands.</p>
+<pre class="r"><code>sin(pi)</code></pre>
+<pre><code>## [1] 1.224647e-16</code></pre>
+<pre class="r"><code>sinpi(1)</code></pre>
+<pre><code>## [1] 0</code></pre>
+<p>What is going on?</p>
+</div>
+<div id="assigning-variable-names" class="section level2">
+<h2>Assigning Variable names</h2>
+<p>R as a caclutor is of limited value if you don’t assign intermediate
+results to variable.</p>
+<pre class="r"><code>my_number &lt;- 60</code></pre>
+<p>Using <code>&lt;-</code> instead of <code>=</code> is good R form.
+Sometimes <code>=</code> might work, but it might also cause problems.
+## Vectors and Data</p>
 <pre class="r"><code>twos &lt;- rep(c(2),5)
 twos</code></pre>
 <pre><code>## [1] 2 2 2 2 2</code></pre>

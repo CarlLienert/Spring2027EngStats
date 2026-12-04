@@ -11,12 +11,76 @@ knitr::opts_chunk$set(echo = TRUE)
 
 Leave the "chunk" above alone. 
 
-## Calculator
+## As Calculator
 
 R can act as a calculator.
 ```{r}
 2+2
 ```
+
+
+## Functions
+
+R has many built in functions.  For example $e^x$:
+
+```{r}
+exp(4)
+```
+which you can use to obtain the constant $e$:
+
+```{r}
+exp(1)
+```
+Be careful that you know what the function is, in fact, doing! Compute $log(10)$:
+
+```{r}
+log(10)
+```
+So, for R, or `log` is the natural logarithm $ln(x)$.  
+
+How do you get $log_{10}(x)$?
+
+Try:
+
+```{r}
+?log
+```
+
+There are a couple solutions.
+
+```{r}
+log10(10)
+```
+
+or 
+
+```{r}
+log(10, base=10)
+```
+Compare the following two commands.
+
+```{r}
+sin(pi)
+```
+
+
+```{r}
+sinpi(1)
+```
+
+What is going on?
+
+## Assigning Variable names
+
+R as a caclutor is of limited value if you don't assign intermediate results to variable.
+
+```{r}
+my_number <- 60
+```
+
+Using `<-` instead of `=` is good R form.  Sometimes `=` might work, but it might also cause problems. 
+## Vectors and Data
+
 
 ```{r}
 twos <- rep(c(2),5)
