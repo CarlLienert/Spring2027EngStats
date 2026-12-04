@@ -2,7 +2,9 @@
 title: "RStudio and R Introduction, Chapter 1"
 author: "Carl"
 date: "2026-12-03"
-output: html_document
+output:
+  html_document: default
+  pdf_document: default
 ---
 
 ```{r setup, include=FALSE}
@@ -11,9 +13,18 @@ knitr::opts_chunk$set(echo = TRUE)
 
 Leave the "chunk" above alone. 
 
+Format of this Rmarkdown document:
+
+  * White space is for dialogue, explain what's going on. 
+  * Shaded boxes are called "chunks".  That's where R code goes.
+    * Please don't put explanations in chunks as commented out code.  It's hard to find/follow there.
+
+**Look in the Help -> Keyboard Shortcuts Help to see how to insert a chunk.**
+
 ## As Calculator
 
-R can act as a calculator.
+R can act as a calculator. Insert a chunk below and ask R to compute something. There are several ways to "run" the code. See if you can find a few.
+
 ```{r}
 2+2
 ```
@@ -21,21 +32,26 @@ R can act as a calculator.
 
 ## Functions
 
-R has many built in functions.  For example $e^x$:
+* R has many built in functions.  For example $e^x$. Insert a chunk and compute $e^4$. (Typing `e^4` won't work, try to figure out what to do.)
 
 ```{r}
 exp(4)
 ```
-which you can use to obtain the constant $e$:
+* Use the function above to find the value of $e$.
 
 ```{r}
 exp(1)
 ```
-Be careful that you know what the function is, in fact, doing! Compute $log(10)$:
+
+
+* Compute $\log(10)$. (I'm going to stop writing "insert a chunk.")
 
 ```{r}
 log(10)
 ```
+
+* Is your answer correct?  If not, what is happening?  Run `?log` in a chunk to get information that might help.  (The output is in th Help pane, probably to the right of this pane.)
+
 So, for R, or `log` is the natural logarithm $ln(x)$.  
 
 How do you get $log_{10}(x)$?
@@ -46,7 +62,7 @@ Try:
 ?log
 ```
 
-There are a couple solutions.
+* If the output from your fist attempt at $\log(10)$ isn't  correct, fix it:
 
 ```{r}
 log10(10)
@@ -72,31 +88,69 @@ What is going on?
 
 ## Assigning Variable names
 
-R as a caclutor is of limited value if you don't assign intermediate results to variable.
+R as a calculator is of limited value if you don't assign intermediate results to variable. The chunk below illustrates how to assign a value to a variable name.  The mac shortcut for `<-` is `option + -`, I think the PC shortcut is `alt + -`.
+
+A word on `<-` vs. `=`: Using `<-` instead of `=` is good R form.  Sometimes `=` might work, but it might also cause problems. 
+
 
 ```{r}
 my_number <- 60
 ```
 
-Using `<-` instead of `=` is good R form.  Sometimes `=` might work, but it might also cause problems. 
+Do the following things:
 
+* assign the number $34$ to the variable `x` (this is the ONLY time you should type `34`)
+* add $x$ to itself
+* output the value $x+x$.
+* *Replace* (that is reassign) $x$ with the value of $x+x$.
+* output $x$ to make sure you get the right thing
+* assign $x+x+x$ to the variable $y$.
+* output $y-2x$
 
 ## Vectors and Data
+
+Data is a collection of numbers.  For example the numbers: 15, 18, 2, 20 might be scores on a quiz. The collection of those 4 numbers are data. One way to store data in R is with a **vector**.
+
+Each chunk below illustrates one way to create a vector.  Write a short explanation of what happened for each chunk.  (Put this explanation in the white space after each chunk. I did the first one.)
+
+```{r}
+data1 <- c(15, 18, 2, 20)
+data1
+```
+
+The chunk above creates a vector, named `data1` with the quiz scores.  The scores were entered manually.
+
+```{r}
+data2 <- 1:6
+data2
+```
+
+```{r}
+data3 <- seq(from=1, to=8, by=2)
+data3
+```
+
+```{r}
+data4 <- seq(from=1, to=8, length.out=4)
+data4
+```
+
+
+```{r}
+data5 <- rep(c(2,4),5)
+data5
+```
+
+
+
+* These are just a few examples of creating vectors.  Others are in the textbook.  The examples there are not exhaustive.  Part of the art of using R is to identify what you want, and then find a way to make it happen.
 
 
 ```{r}
 twos <- rep(c(2),5)
-twos
+count <- 1:5
 ```
 
-A vector with the integers $0$ through $4$.
-
-```{r}
-count <- 0:4
-count
-
-
-```
 
 A vector with the powers of $2$: $2^k$
 
